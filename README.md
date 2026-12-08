@@ -190,7 +190,7 @@ A CUDA-compatible GPU is optional because the application can run inference on t
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/ahmedez10/brain-tumor-detection-)
 ```
 
 ### 2. Open the project directory
