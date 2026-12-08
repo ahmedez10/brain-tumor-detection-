@@ -16,4 +16,3 @@ requests
 gradio
 jupyter
 ipykernel
-notebook
