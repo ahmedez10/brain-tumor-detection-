@@ -1,0 +1,14 @@
+{
+    "model": "yolo11n.pt",
+    "epochs": 50,
+    "imgsz": 512,
+    "batch": 12,
+    "workers": 3,
+    "device": 0,
+    "optimizer": "SGD",
+    "patience": 10,
+    "seed": 42,
+    "status": "completed",
+    "weights": "C:\\Users\\ahmed\\OneDrive\\Desktop\\final ai pro\\hyperparameter_tuning\\482dfd5020b5\\weights\\best.pt",
+    "results": "C:\\Users\\ahmed\\OneDrive\\Desktop\\final ai pro\\hyperparameter_tuning\\482dfd5020b5\\results.csv"
+}

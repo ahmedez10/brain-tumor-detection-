@@ -1,0 +1,41 @@
+{
+    "dataset_images": 697,
+    "training_images": 522,
+    "evaluation_images": 175,
+    "model_names": [
+        "Baseline",
+        "SGD",
+        "AdamW",
+        "HighResolution640"
+    ],
+    "routing_results": {
+        "router_mean_f1": 0.9116190476190477,
+        "baseline_mean_f1": 0.9068571428571428,
+        "oracle_mean_f1": 0.9512380952380954,
+        "router_gain_vs_baseline": 0.004761904761904856,
+        "router_selected_distribution": {
+            "Baseline": 72,
+            "SGD": 39,
+            "AdamW": 3,
+            "HighResolution640": 61
+        }
+    },
+    "regression_errors": {
+        "Baseline": {
+            "MAE": 0.1416723047343811,
+            "RMSE": 0.23780235588621693
+        },
+        "SGD": {
+            "MAE": 0.16627025861364628,
+            "RMSE": 0.2671568360454989
+        },
+        "AdamW": {
+            "MAE": 0.1642890199728463,
+            "RMSE": 0.252255388014025
+        },
+        "HighResolution640": {
+            "MAE": 0.1362691838862195,
+            "RMSE": 0.24048148492901716
+        }
+    }
+}

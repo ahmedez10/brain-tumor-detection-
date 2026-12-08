@@ -1,0 +1,9 @@
+path: C:\Users\ahmed\Downloads\brain tumor\brisc2025_yolo\raw
+train: images/train
+val: images/val
+test: images/test
+nc: 3
+names:
+  0: glioma
+  1: meningioma
+  2: pituitary

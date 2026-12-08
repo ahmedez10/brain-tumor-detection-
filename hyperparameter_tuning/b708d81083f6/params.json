@@ -1,0 +1,15 @@
+{
+    "model": "yolo11n.pt",
+    "epochs": 50,
+    "imgsz": 512,
+    "batch": 12,
+    "workers": 3,
+    "device": 0,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "patience": 10,
+    "seed": 42,
+    "status": "completed",
+    "weights": "C:\\Users\\ahmed\\OneDrive\\Desktop\\final ai pro\\hyperparameter_tuning\\b708d81083f6\\weights\\best.pt",
+    "results": "C:\\Users\\ahmed\\OneDrive\\Desktop\\final ai pro\\hyperparameter_tuning\\b708d81083f6\\results.csv"
+}
